@@ -128,3 +128,7 @@ const baseData = {
 
 const halResponse = getCollectionResponse(baseData);
 ```
+
+## Support
+
+If this project is useful to you, you can support its maintenance on [Ko-fi](https://ko-fi.com/hectorae21).
